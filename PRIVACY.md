@@ -1,6 +1,6 @@
 # Privacy Policy — Revenue Cloud Navigator
 
-_Last updated: [19-07-2026]_
+_Last updated:19-07-2026
 
 Revenue Cloud Navigator ("the extension") is a browser tool that helps Salesforce
 admins, consultants and developers navigate Revenue Cloud configuration — context
@@ -60,7 +60,7 @@ If this policy changes, the updated version will be posted at this URL and the
 
 ## Contact
 
-Questions about this policy: **[dk94salesforce@gmail.com]**
+Questions about this policy: dk94salesforce@gmail.com
 
 ---
 
